@@ -12,6 +12,8 @@ app = FastAPI(title="Contact Form Application")
 Base.metadata.create_all(bind=engine)
 
 
+
+
 @app.get("/", response_class=HTMLResponse)
 def contact_form():
     return """
